@@ -1,0 +1,7 @@
+# Placeholder author. Rename this file to your own slug (it becomes /author/<slug>/),
+# update every `author:` field that points to it, and replace the details below.
+name: Editorial Team
+bio: We research the products we write about using documentation, independent reviews and user feedback, and we update our guides when prices or products change.
+expertise:
+  - Product research
+  - Buying guides
