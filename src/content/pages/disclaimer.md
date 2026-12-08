@@ -1,10 +1,8 @@
 ---
 title: Disclaimer
-description: The limits of the information on this site and how to use our reviews and buying guides.
+description: The limits of the information on this site.
 ---
 
-The content on this site is for general information only. We research products and check facts carefully, but prices, features and availability change, and mistakes can happen. Check the details with the seller before you buy.
+The content on this site is for general information only. We aim to keep it accurate, but it may be incomplete or out of date, and it is not professional advice.
 
-Our reviews reflect our own experience and opinions. Your results may differ.
-
-We are not responsible for the products, services or content of other websites we link to.
+We are not responsible for the content or practices of other websites we link to.

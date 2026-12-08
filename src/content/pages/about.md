@@ -1,16 +1,12 @@
 ---
 title: About us
-description: Who we are, how we choose what to review, and how this site makes money.
+description: Who we are and how the pages on this site are written.
 ---
 
-We help readers pick the right product the first time. Every review, comparison and buying guide on this site is written to help you compare options with clear, honest information.
+This site publishes practical guides written to be clear and easy to use. Each page aims to answer one question well, in plain language.
 
-## How we review
+## How pages are written
 
-We research products using manufacturer documentation, independent reviews and user feedback, and we say clearly in each review when we have tested a product hands-on. We note what works, what does not, and who each product suits.
+Each page is written to be accurate, easy to read and useful on its own. Pages are updated when the facts they rely on change.
 
-[Describe how you evaluate products before publishing.] When a product changes or a better option appears, we update our recommendations.
-
-## How we make money
-
-Some links on this site are affiliate links. If you buy through one, we may earn a commission at no extra cost to you. It never decides what we recommend. See our [affiliate disclosure](/affiliate-disclosure/) for details.
+Found an error or have a suggestion? Visit the [contact page](/contact/).

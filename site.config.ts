@@ -5,5 +5,5 @@ export default defineSiteConfig({
   name: "__SITE_NAME__",
   url: "__SITE_URL__",
   theme: "__SITE_THEME__",
-  description: "Independent reviews, comparisons and buying guides to help you choose with confidence.",
+  description: "Clear, practical guides to help you find the answers you need.",
 });

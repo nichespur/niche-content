@@ -1,8 +1,8 @@
 # Sample product used by the sample review. Products have no page of their own, so they
 # take no `sample` flag: delete this file together with src/content/reviews/example-product.md
-# and the `example-product` line in src/links.yaml once you add real products.
+# once you add real products. To make a product an affiliate product, add `link: <id>` here
+# and the matching `<id>: https://...` line to src/links.yaml.
 name: Example Product
 brand: Example Brand
 officialUrl: https://example.com/example-product
-link: example-product
 price: $49

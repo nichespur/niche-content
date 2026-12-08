@@ -33,4 +33,4 @@ Be honest about the downsides. It makes the rest of your review easier to trust.
 
 ## Who should buy it
 
-Link to the product through its affiliate id, like this: [check the price of Example Product](/go/example-product).
+Link to the product through its affiliate id once you have one: add the link to `src/links.yaml`, set `link:` on the product, and link to it from the text with the product's link id.
