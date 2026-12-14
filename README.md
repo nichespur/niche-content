@@ -7,7 +7,7 @@ A review and buying-guide site built with [Astro](https://astro.build) and `@nic
 - `site.config.ts`: site name, address, theme, accent colour and fonts.
 - `src/content/`: your articles, reviews, comparisons, roundups, products, authors and pages.
 - `src/links.yaml`: your affiliate links. Content links to them as `/go/<id>`.
-- `public/`: images and the favicon. A file at `public/images/photo.jpg` is used as `/images/photo.jpg`.
+- `public/`: images and other static files (the kit generates a favicon; add `public/favicon.svg` to use your own). A file at `public/images/photo.jpg` is used as `/images/photo.jpg`.
 
 The pages, sitemap, robots.txt, RSS feed and structured data all come from the kit, so there is no page code to maintain.
 
