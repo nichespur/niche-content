@@ -1,6 +1,6 @@
-# Your NicheSpur content site
+# Your Fuyuzhe content site
 
-A review and buying-guide site built with [Astro](https://astro.build) and `@nichespur/kit`. NicheSpur created this repository for you and deploys it to your own Cloudflare account.
+A review and buying-guide site built with [Astro](https://astro.build) and `@nichespur/kit`. Fuyuzhe created this repository for you and deploys it to your own Cloudflare account.
 
 ## What to edit
 
@@ -29,6 +29,6 @@ npm run build   # checks every content file; fix any error it prints
 
 ## Publishing
 
-- Every push to `main` is deployed to your live site after NicheSpur checks it.
+- Every push to `main` is deployed to your live site after Fuyuzhe checks it.
 - Every pull request gets its own preview address, posted as a comment on the PR. **Preview addresses are public** and are never indexed by search engines. Do not put anything private in a preview.
-- You do not need to set any Cloudflare secrets: NicheSpur has added them to the repository. The deploy workflow reads NicheSpur's address from the repository variable `NICHESPUR_URL`; do not delete it.
+- You do not need to set any Cloudflare secrets: Fuyuzhe has added them to the repository. The deploy workflow reads Fuyuzhe's address from the repository variable `NICHESPUR_URL`; do not delete it.
